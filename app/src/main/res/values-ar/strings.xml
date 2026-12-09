@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جداول سلطان زماني</string>
+    <string name="logo_desc">شعار التطبيق</string>
+    <string name="back">رجوع</string>
+    <string name="more_options">المزيد</string>
+
+    <string name="schedules_title">الجداول</string>
+    <string name="new_schedule">جدول جديد</string>
+    <string name="create_schedule">إنشاء جدول</string>
+    <string name="rename_schedule">إعادة تسمية الجدول</string>
+    <string name="schedule_name">اسم الجدول</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="create">إنشاء</string>
+    <string name="ok">موافق</string>
+    <string name="clear">مسح</string>
+
+    <string name="delete_schedule_title">حذف الجدول؟</string>
+    <string name="delete_schedule_message">سيتم حذف «%1$s» وجميع أحداثه.</string>
+    <string name="delete_event_title">حذف الحدث؟</string>
+    <string name="delete_event_message">سيتم حذف «%1$s».</string>
+
+    <string name="add_event">إضافة حدث</string>
+    <string name="new_event">حدث جديد</string>
+    <string name="edit_event">تعديل الحدث</string>
+    <string name="no_schedules_title">لا توجد جداول بعد</string>
+    <string name="no_schedules_body">أنشئ أول جدول لك لتبدأ بتنظيم أسبوعك.</string>
+    <string name="no_events_title">لا يوجد شيء مخطط</string>
+    <string name="no_events_body">اضغط «إضافة حدث» لتخطيط شيء لهذا اليوم.</string>
+
+    <string name="field_title">العنوان / اسم المادة</string>
+    <string name="field_days">الأيام</string>
+    <string name="every_day">كل يوم</string>
+    <string name="field_start">وقت البدء</string>
+    <string name="field_end">وقت الانتهاء (اختياري)</string>
+    <string name="not_set">غير محدد</string>
+    <string name="field_category">النوع (اختياري)</string>
+    <string name="category_none">بدون</string>
+    <string name="category_lecture">محاضرة</string>
+    <string name="category_tutorial">شرح مسائل</string>
+    <string name="category_lab">معمل</string>
+    <string name="category_general">تذكير عام</string>
+
+    <string name="field_reminder">التذكير</string>
+    <string name="reminder_off">بدون</string>
+    <string name="reminder_at_time">عند وقت البدء</string>
+    <string name="reminder_before">قبل %1$d دقيقة</string>
+    <string name="reminder_custom">مخصص</string>
+    <string name="reminder_custom_hint">عدد الدقائق قبل البدء</string>
+
+    <string name="error_title_required">العنوان مطلوب</string>
+    <string name="error_days_required">اختر يومًا واحدًا على الأقل</string>
+    <string name="error_end_before_start">يجب أن يكون وقت الانتهاء بعد وقت البدء</string>
+    <string name="error_custom_invalid">أدخل رقمًا من 0 إلى 10080</string>
+
+    <string name="permission_notifications_body">فعّل الإشعارات حتى تصلك التذكيرات.</string>
+    <string name="permission_alarm_body">اسمح بالمنبهات الدقيقة لتصلك التذكيرات في الدقيقة المحددة بالضبط.</string>
+    <string name="permission_grant">السماح</string>
+
+    <string name="language">اللغة</string>
+    <string name="language_system">لغة النظام</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <string name="channel_name">تذكيرات الجدول</string>
+    <string name="channel_description">تذكيرات بأحداث جداولك</string>
+    <string name="notif_starting_now">يبدأ الآن · %1$s</string>
+    <string name="notif_starts_in">يبدأ بعد %1$d دقيقة · %2$s</string>
+</resources>

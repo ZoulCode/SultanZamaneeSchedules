@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sultan Zamanee Schedules</string>
+    <string name="logo_desc">App logo</string>
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+
+    <string name="schedules_title">Schedules</string>
+    <string name="new_schedule">New schedule</string>
+    <string name="create_schedule">Create schedule</string>
+    <string name="rename_schedule">Rename schedule</string>
+    <string name="schedule_name">Schedule name</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="create">Create</string>
+    <string name="ok">OK</string>
+    <string name="clear">Clear</string>
+
+    <string name="delete_schedule_title">Delete schedule?</string>
+    <string name="delete_schedule_message">“%1$s” and all of its events will be deleted.</string>
+    <string name="delete_event_title">Delete event?</string>
+    <string name="delete_event_message">“%1$s” will be removed.</string>
+
+    <string name="add_event">Add event</string>
+    <string name="new_event">New event</string>
+    <string name="edit_event">Edit event</string>
+    <string name="no_schedules_title">No schedules yet</string>
+    <string name="no_schedules_body">Create your first schedule to start planning your week.</string>
+    <string name="no_events_title">Nothing planned</string>
+    <string name="no_events_body">Tap “Add event” to plan something for this day.</string>
+
+    <string name="field_title">Title / Subject name</string>
+    <string name="field_days">Days</string>
+    <string name="every_day">Every day</string>
+    <string name="field_start">Start time</string>
+    <string name="field_end">End time (optional)</string>
+    <string name="not_set">Not set</string>
+    <string name="field_category">Type (optional)</string>
+    <string name="category_none">None</string>
+    <string name="category_lecture">Lecture</string>
+    <string name="category_tutorial">Tutorial / Problem solving</string>
+    <string name="category_lab">Lab</string>
+    <string name="category_general">General reminder</string>
+
+    <string name="field_reminder">Reminder</string>
+    <string name="reminder_off">Off</string>
+    <string name="reminder_at_time">At start time</string>
+    <string name="reminder_before">%1$d min before</string>
+    <string name="reminder_custom">Custom</string>
+    <string name="reminder_custom_hint">Minutes before start</string>
+
+    <string name="error_title_required">A title is required</string>
+    <string name="error_days_required">Select at least one day</string>
+    <string name="error_end_before_start">End time must be after the start time</string>
+    <string name="error_custom_invalid">Enter a number from 0 to 10080</string>
+
+    <string name="permission_notifications_body">Turn on notifications so your reminders can reach you.</string>
+    <string name="permission_alarm_body">Allow exact alarms so reminders arrive at precisely the right minute.</string>
+    <string name="permission_grant">Allow</string>
+
+    <string name="language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <string name="channel_name">Schedule reminders</string>
+    <string name="channel_description">Reminders for the events in your schedules</string>
+    <string name="notif_starting_now">Starting now · %1$s</string>
+    <string name="notif_starts_in">Starts in %1$d min · %2$s</string>
+</resources>
